@@ -3,7 +3,7 @@
 
 
 ### Tutorials:
-- Inventory: https://www.youtube.com/watch?v=b2atcZWYi3E
+- Inventory: https://www.youtube.com/watch?v=b2atcZWYi3E (17.30)
 
 ### Unreal asset libraries
 - **CG Trader:** https://www.cgtrader.com/ (for 3D models)
