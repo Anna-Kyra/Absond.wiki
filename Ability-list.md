@@ -1,12 +1,13 @@
 ## On world:
-Telekinesis:
-Air: Double jump
-Plant: When blast under, get plant platform (differce size how long it's hold in) has a certain size. On evolution it get's bigger.
+- Telekinesis: Open things, move things
+- Air: Double jump, soft landing
+- Plant: When blast under, get plant platform (differce size how long it's hold in) has a certain size. On evolution it get's bigger.
 
 
 ## On Enemies:
-Air: pushes enemy away
-Plant: Plant grows fast under enemy and goes a away, making a foe dazed after falling.
+- Telekinesis: Trows enemies
+- Air: pushes enemy away
+- Plant: Plant grows fast under enemy and goes a away, making a foe dazed after falling.
 When evolutionised enemy gets crushed on the ceiling
 
 Notes:
