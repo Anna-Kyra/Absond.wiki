@@ -1,16 +1,15 @@
 ## On world:
-- Telekinesis: Open things, move things
-- Bend Metal: Break metal (Like a cell block)
+- Telekinesis: Open things, move things. On evolution can control bigger objects.
+- Bend Metal: Break metal (Like a cell block). On evolution can control bigger metal objects.
 - Air: Double jump, soft landing
 - Plant: When blast under, get plant platform (differce size how long it's hold in) has a certain size. On evolution it get's bigger.
 
 
 ## On Enemies:
-- Telekinesis: Trows enemies
-- Bend Metal: Breaks enemies shield
-- Air: pushes enemy away
-- Plant: Plant grows fast under enemy and goes a away, making a foe dazed after falling.
-When evolutionised enemy gets crushed on the ceiling
+- Telekinesis: Trows enemies. On control can control bigger enemies.
+- Bend Metal: Breaks enemies shield. On evolution can break bigger shields and armor
+- Air: pushes enemy away. On evolution can push multiple enemies away
+- Plant: Plant grows fast under enemy and goes a away, making a foe dazed after falling. When evolutionised enemy gets crushed on the ceiling
 
 ### Notes:
 Evolution:
