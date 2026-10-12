@@ -18,3 +18,5 @@ Evolution:
 - When holding one ability for a few seconds, it powers up and makes the effect bigger.
 - Maybe some enemies has a shield that can only be broken with a certain abilitie (seen as a colered lining around the enemy)
 
+- Can evolution plants with plant growing substance that is located in chests somewhere in the game.
+
