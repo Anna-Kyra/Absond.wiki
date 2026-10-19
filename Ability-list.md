@@ -15,6 +15,13 @@
 - Fire: Burns enemies (just basic attack). On evolution more damage
 - Invisibility: Can go past enemies without being spotted, invisibility is longer on evolution.
 
+
+### Basket
+- Wordt ergens in het begin van de game in een chest gevonden.
+- Updaten:
+-- Meer slots
+-- Sneller gardenen
+
 ### Notes:
 Evolution:
 - On evolution the power takes longer to burn out.
