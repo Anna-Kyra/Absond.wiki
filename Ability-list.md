@@ -23,3 +23,4 @@ Evolution:
 
 - Can evolution plants with plant growing substance that is located in chests somewhere in the game.
 
+- Er zijn niet alleen zaadjes maar ook fruit in de wereld te vinden. Als je een fruit eet helemaal krijg je saadjes, zodat je infinite fruit krijgt als je het wilt planten, maar dan duurt het wel effe.
