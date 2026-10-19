@@ -19,8 +19,8 @@
 ### Basket
 - Wordt ergens in het begin van de game in een chest gevonden.
 - Updaten:
--- Meer slots
--- Sneller gardenen
+- - Meer slots
+- - Sneller gardenen
 
 ### Notes:
 Evolution:
