@@ -2,7 +2,8 @@
 - Telekinesis: Open things, move things. On evolution can control bigger objects.
 - Bend Metal: Break metal (Like a cell block). On evolution can control bigger metal objects.
 - Air: Double jump, soft landing
-- Plant: When blast under, get plant platform (differce size how long it's hold in) has a certain size. On evolution it get's bigger.
+- Plant: When blast under, get plant platform (differce size how long it's hold in) has a certain size. Can grow vines on places were plants are on the ceiling. Can grow plants faster. On evolution it get's bigger.
+
 - Fire: When equiped glows in hand, can go to dark places, can burn things.
 - Invisibility: Can go past enemies without being spotted
 
