@@ -5,6 +5,7 @@
 ### Tutorials:
 - Inventory: https://www.youtube.com/watch?v=b2atcZWYi3E (17.30)
 - Outline materiaal + interact widget popup: https://www.youtube.com/watch?v=ZiD8GuFLGsI
+- Invisiblility effect: https://www.youtube.com/watch?v=JHm2mC0DO2w
 
 ### Unreal asset libraries
 - **CG Trader:** https://www.cgtrader.com/ (for 3D models)
