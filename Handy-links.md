@@ -7,6 +7,7 @@
 - Outline materiaal + interact widget popup: https://www.youtube.com/watch?v=ZiD8GuFLGsI
 - Invisiblility effect: https://www.youtube.com/watch?v=JHm2mC0DO2w
 - Character animation: https://www.youtube.com/watch?v=EId44vZ2uWg
+- Stylized fire: https://www.youtube.com/watch?v=OnxiEY3Khow
 
 ### Unreal asset libraries
 - **CG Trader:** https://www.cgtrader.com/ (for 3D models)
