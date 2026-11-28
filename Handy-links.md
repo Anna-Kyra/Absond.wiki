@@ -9,6 +9,8 @@
 - Character animation: https://www.youtube.com/watch?v=EId44vZ2uWg
 - Stylized fire: https://www.youtube.com/watch?v=OnxiEY3Khow
 
+- Character Animation: https://www.youtube.com/watch?v=I3uiXmGTJMw
+
 ### Unreal asset libraries
 - **CG Trader:** https://www.cgtrader.com/ (for 3D models)
 - **Maximo:** https://www.mixamo.com/#/ (for 3D animations)
